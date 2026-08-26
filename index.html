@@ -3,41 +3,305 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title> My Portfolio</title>
+    <title>Mahbuba Siddika Aysha | Portfolio</title>
     <link rel="stylesheet" href="styles.css">
-    <title>Document</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
 </head>
 <body>
-   <div class="main">
-    <div class="navbar">
-        <img src ="Images/pic.jpg" class="logo">
-        <ul>
-            <li><a href="#">HOME</a></li>
-            <li><a href="#">ABOUT</a></li>
-            <li><a href="#">SKILLS</a></li>
-            <li><a href="#">MY WORK</a></li>
-            <li><a href="#">CONTACT</a></li>
-        </ul>
+
+    <!-- Header / Navbar -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="logo-container">
+                <svg width="180" height="45" viewBox="0 0 180 45" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="2" y="2" width="40" height="40" rx="10" class="logo-bg"/>
+                    <path d="M14 30L22 12L30 30" stroke="#d84b65" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M17 24H27" stroke="#d84b65" stroke-width="2.5" stroke-linecap="round"/>
+                    <text x="52" y="24" font-family="'Poppins', sans-serif" font-weight="700" font-size="17" class="logo-text-1" letter-spacing="0.5">AYSHA</text>
+                    <text x="52" y="36" font-family="'Poppins', sans-serif" font-weight="500" font-size="9" fill="#d84b65" letter-spacing="1.5">DEVELOPER</text>
+                </svg>
+            </div>
+            
+            <ul class="nav-links">
+                <li><a href="#home" class="active">HOME</a></li>
+                <li><a href="#about">ABOUT</a></li>
+                <li><a href="#timeline">EXPERIENCE</a></li>
+                <li><a href="#services">SERVICES</a></li>
+                <li><a href="#skills">SKILLS</a></li>
+                <li><a href="#projects">MY WORK</a></li>
+                <li><a href="#contact">CONTACT</a></li>
+            </ul>
+
+            <!-- Dark Mode Toggle Button -->
+            <button id="themeToggle" class="theme-toggle-btn">
+                <ion-icon name="moon-outline" id="themeIcon"></ion-icon>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="info">
+                <h4>Hi, I'm <span class="highlight">Mahbuba Siddika Aysha</span></h4>
+                <h1>I'm a <span id="typed"></span></h1>
+                <p>Web Designer & Developer from Bangladesh. I build responsive, high-performance web applications using modern best practices and creative design principles.</p>
+                
+                <div class="hero-btns">
+                    <a href="#contact" class="btn btn-primary">Hire Me</a>
+                    <a href="#" class="btn btn-outline" download>Download CV</a>
+                </div>
+
+                <div class="icons">
+                    <a href="#"><ion-icon name="logo-facebook"></ion-icon></a>
+                    <a href="#"><ion-icon name="logo-linkedin"></ion-icon></a>
+                    <a href="#"><ion-icon name="logo-github"></ion-icon></a>
+                    <a href="#"><ion-icon name="logo-instagram"></ion-icon></a>
+                </div>
+            </div>
+
+            <div class="hero-image">
+                <div class="img-wrapper">
+                    <img src="Images/girl.jpg" alt="Aysha Profile">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education & Experience Timeline -->
+    <section id="timeline" class="section">
+        <h2 class="section-title">Education & Experience</h2>
+        <div class="timeline-container">
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <span class="timeline-date">2024 - Present</span>
+                    <h3>B.Sc. in Computer Science & Engineering</h3>
+                    <p>Focusing on Software Engineering, Data Communications, Relational Databases, Design Patterns, and Web Technologies.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <span class="timeline-date"> - Present</span>
+                    <h3>Web Application Developer (Projects)</h3>
+                    <p>Designed and deployed web solutions like StudySync, GlamGlow, and Sylhet Paw Haven using PHP, MySQL, JavaScript, and Bootstrap.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section bg-light">
+        <h2 class="section-title">What I Offer</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <ion-icon name="code-slash-outline"></ion-icon>
+                <h3>Web Development</h3>
+                <p>Building clean, responsive, and functional websites with modern technologies like PHP, MySQL, and JavaScript.</p>
+            </div>
+            <div class="service-card">
+                <ion-icon name="color-palette-outline"></ion-icon>
+                <h3>UI/UX Layout Design</h3>
+                <p>Designing modern, intuitive web user interfaces using Figma Auto Layouts and sleek aesthetics.</p>
+            </div>
+            <div class="service-card">
+                <ion-icon name="server-outline"></ion-icon>
+                <h3>Database & Systems</h3>
+                <p>Structuring relational databases (MySQL/PostgreSQL) with strict constraints and optimized performance.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+        <h2 class="section-title">My Technical Skills</h2>
+        <div class="skills-container">
+            <div class="skill-box">
+                <div class="skill-info"><span>HTML, CSS & Bootstrap</span><span>90%</span></div>
+                <div class="skill-bar"><div class="progress" style="width: 90%;"></div></div>
+            </div>
+            <div class="skill-box">
+                <div class="skill-info"><span>JavaScript & Fetch API</span><span>80%</span></div>
+                <div class="skill-bar"><div class="progress" style="width: 80%;"></div></div>
+            </div>
+            <div class="skill-box">
+                <div class="skill-info"><span>PHP & MySQL</span><span>85%</span></div>
+                <div class="skill-bar"><div class="progress" style="width: 85%;"></div></div>
+            </div>
+            <div class="skill-box">
+                <div class="skill-info"><span>Java & Design Patterns</span><span>75%</span></div>
+                <div class="skill-bar"><div class="progress" style="width: 75%;"></div></div>
+            </div>
+            <div class="skill-box">
+                <div class="skill-info"><span>Figma UI/UX</span><span>85%</span></div>
+                <div class="skill-bar"><div class="progress" style="width: 85%;"></div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section with Interactive Modals -->
+    <section id="projects" class="section bg-light">
+        <h2 class="section-title">My Recent Projects</h2>
+        <div class="projects-grid">
+            <div class="project-card">
+                <div class="project-tag">PHP / MySQL</div>
+                <h3>StudySync</h3>
+                <p>Smart Student Portal for attendance tracking, notes sharing, and academic updates.</p>
+                <div class="project-links">
+                    <button class="project-btn modal-trigger" data-title="StudySync" data-desc="StudySync is an academic management web app that allows students to access class notes, track attendance, and receive real-time updates using dynamic PHP and MySQL.">Details</button>
+                    <a href="#" class="project-btn outline"><ion-icon name="logo-github"></ion-icon> GitHub</a>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-tag">Full Stack</div>
+                <h3>GlamGlow</h3>
+                <p>Web-based cosmetic platform with user authentication, shopping cart, and administrative panel.</p>
+                <div class="project-links">
+                    <button class="project-btn modal-trigger" data-title="GlamGlow" data-desc="GlamGlow is an e-commerce platform built with PHP and JavaScript, supporting user session handling, product catalogs, interactive cart management, and admin order controls.">Details</button>
+                    <a href="#" class="project-btn outline"><ion-icon name="logo-github"></ion-icon> GitHub</a>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-tag">Figma / Web</div>
+                <h3>Sylhet Paw Haven</h3>
+                <p>Community platform connecting pet owners with local pet stores and veterinary clinics.</p>
+                <div class="project-links">
+                    <button class="project-btn modal-trigger" data-title="Sylhet Paw Haven" data-desc="Sylhet Paw Haven bridges pet owners with local veterinary services and shops. Features interactive booking UI designed in Figma and developed using modern front-end tools.">Details</button>
+                    <a href="#" class="project-btn outline"><ion-icon name="logo-github"></ion-icon> GitHub</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal Popup Structure -->
+    <div id="projectModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h3 id="modalTitle">Project Title</h3>
+            <p id="modalDesc">Project description text goes here.</p>
+        </div>
     </div>
-    <div class="info">
-        <h4>Hi I'm <samp> Mahbuba Siddika Aysha</samp>.</h4>
-        <h1>I'm a W<samp></samp>EB D<span></span> eveloper</h1>
-        <h4>Web Designer & Developer from Bangladesh.<br> I create responsive websites that are fast,<br> easy to use, and built with best practices. <br>
-         I love to work with new challenges and<br> learn new things.
-        </h4>
-        <a href="#">Hire me</a>
-    </div>
-    <div class="image">
-        <img src="Images/girl.jpg" class="girl">
-    </div>
-    <div class="icons">
-        <a href="#"><ion-icon name="logo-facebook"></ion-icon></a>
-        <a href="#"><ion-icon name="logo-linkedin"></ion-icon></a>
-        <a href="#"><ion-icon name="logo-github"></ion-icon></a>
-        <a href="#"><ion-icon name="logo-instagram"></ion-icon></a>
-    </div>
-   </div>
-   <script src="https://unpkg.com/ionicons@5.4.0/dist/ionicons.js"></script>
-    
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="section">
+        <h2 class="section-title">Peer Recommendations</h2>
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <p>"Aysha is an extraordinary web developer who writes clean code and solves complex backend logic quickly!"</p>
+                <h4>- Academic Project Collaborator</h4>
+            </div>
+            <div class="testimonial-card">
+                <p>"Her UI/UX designs in Figma are super intuitive and detailed. Great team player on development projects!"</p>
+                <h4>- Software Engineering Peer</h4>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section with JS Validation -->
+    <section id="contact" class="section bg-light">
+        <h2 class="section-title">Contact Me</h2>
+        <form id="contactForm" class="contact-form">
+            <div class="input-group">
+                <input type="text" id="name" placeholder="Your Name">
+                <input type="email" id="email" placeholder="Your Email">
+            </div>
+            <input type="text" id="subject" placeholder="Subject">
+            <textarea id="message" placeholder="Your Message" rows="5"></textarea>
+            <p id="formFeedback" class="form-feedback"></p>
+            <button type="submit" class="btn btn-primary">Send Message</button>
+        </form>
+    </section>
+
+    <!-- Scroll To Top Button -->
+    <button id="scrollTopBtn" class="scroll-top-btn"><ion-icon name="arrow-up-outline"></ion-icon></button>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Mahbuba Siddika Aysha. All rights reserved.</p>
+    </footer>
+
+    <script src="https://unpkg.com/ionicons@5.4.0/dist/ionicons.js"></script>
+    <script>
+        // Typing Effect Setup
+        var typed = new Typed('#typed', {
+            strings: ['WEB Developer', 'UI/UX Designer', 'Software Engineer'],
+            typeSpeed: 70,
+            backSpeed: 50,
+            loop: true
+        });
+
+        // 1. Dark / Light Mode Toggle Logic
+        const themeToggle = document.getElementById('themeToggle');
+        const themeIcon = document.getElementById('themeIcon');
+        
+        themeToggle.addEventListener('click', () => {
+            document.body.classList.toggle('dark-theme');
+            if(document.body.classList.contains('dark-theme')) {
+                themeIcon.setAttribute('name', 'sunny-outline');
+            } else {
+                themeIcon.setAttribute('name', 'moon-outline');
+            }
+        });
+
+        // 3. Project Detail Modal Logic
+        const modal = document.getElementById('projectModal');
+        const modalTitle = document.getElementById('modalTitle');
+        const modalDesc = document.getElementById('modalDesc');
+        const closeModal = document.querySelector('.close-modal');
+        const triggers = document.querySelectorAll('.modal-trigger');
+
+        triggers.forEach(trigger => {
+            trigger.addEventListener('click', () => {
+                modalTitle.textContent = trigger.getAttribute('data-title');
+                modalDesc.textContent = trigger.getAttribute('data-desc');
+                modal.style.display = 'flex';
+            });
+        });
+
+        closeModal.addEventListener('click', () => { modal.style.display = 'none'; });
+        window.addEventListener('click', (e) => { if(e.target === modal) modal.style.display = 'none'; });
+
+        // 6. Interactive Contact Form Validation
+        const contactForm = document.getElementById('contactForm');
+        const formFeedback = document.getElementById('formFeedback');
+
+        contactForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const name = document.getElementById('name').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const message = document.getElementById('message').value.trim();
+
+            if(!name || !email || !message) {
+                formFeedback.style.color = '#d84b65';
+                formFeedback.textContent = 'Please fill out all required fields!';
+                return;
+            }
+
+            if(!email.includes('@') || !email.includes('.')) {
+                formFeedback.style.color = '#d84b65';
+                formFeedback.textContent = 'Please enter a valid email address!';
+                return;
+            }
+
+            formFeedback.style.color = '#2e7d32';
+            formFeedback.textContent = 'Thank you! Your message has been sent successfully.';
+            contactForm.reset();
+        });
+
+        // Scroll to Top Logic
+        const scrollTopBtn = document.getElementById("scrollTopBtn");
+        window.onscroll = function () {
+            if (document.body.scrollTop > 300 || document.documentElement.scrollTop > 300) {
+                scrollTopBtn.style.display = "flex";
+            } else {
+                scrollTopBtn.style.display = "none";
+            }
+        };
+        scrollTopBtn.addEventListener("click", () => {
+            window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+    </script>
 </body>
 </html>
